@@ -1,0 +1,3 @@
+Z:/gameprogramming/snake/build/CMakeFiles/snake.dir
+Z:/gameprogramming/snake/build/CMakeFiles/ALL_BUILD.dir
+Z:/gameprogramming/snake/build/CMakeFiles/ZERO_CHECK.dir

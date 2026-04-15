@@ -1,0 +1,27 @@
+# CMake generation dependency list for this directory.
+Z:/gameprogramming/snake/CMakeLists.txt
+Z:/gameprogramming/snake/build/CMakeFiles/4.3.0-rc2/CMakeCXXCompiler.cmake
+Z:/gameprogramming/snake/build/CMakeFiles/4.3.0-rc2/CMakeRCCompiler.cmake
+Z:/gameprogramming/snake/build/CMakeFiles/4.3.0-rc2/CMakeSystem.cmake
+Z:/vc/share/cmake-4.3/Modules/CMakeCXXInformation.cmake
+Z:/vc/share/cmake-4.3/Modules/CMakeCommonLanguageInclude.cmake
+Z:/vc/share/cmake-4.3/Modules/CMakeGenericSystem.cmake
+Z:/vc/share/cmake-4.3/Modules/CMakeInitializeConfigs.cmake
+Z:/vc/share/cmake-4.3/Modules/CMakeLanguageInformation.cmake
+Z:/vc/share/cmake-4.3/Modules/CMakeRCInformation.cmake
+Z:/vc/share/cmake-4.3/Modules/CMakeSystemSpecificInformation.cmake
+Z:/vc/share/cmake-4.3/Modules/CMakeSystemSpecificInitialize.cmake
+Z:/vc/share/cmake-4.3/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+Z:/vc/share/cmake-4.3/Modules/Compiler/MSVC-CXX.cmake
+Z:/vc/share/cmake-4.3/Modules/Compiler/MSVC.cmake
+Z:/vc/share/cmake-4.3/Modules/Internal/CMakeCXXLinkerInformation.cmake
+Z:/vc/share/cmake-4.3/Modules/Internal/CMakeCommonLinkerInformation.cmake
+Z:/vc/share/cmake-4.3/Modules/Linker/MSVC-CXX.cmake
+Z:/vc/share/cmake-4.3/Modules/Linker/MSVC.cmake
+Z:/vc/share/cmake-4.3/Modules/Platform/Linker/Windows-MSVC-CXX.cmake
+Z:/vc/share/cmake-4.3/Modules/Platform/Linker/Windows-MSVC.cmake
+Z:/vc/share/cmake-4.3/Modules/Platform/Windows-Initialize.cmake
+Z:/vc/share/cmake-4.3/Modules/Platform/Windows-MSVC-CXX.cmake
+Z:/vc/share/cmake-4.3/Modules/Platform/Windows-MSVC.cmake
+Z:/vc/share/cmake-4.3/Modules/Platform/Windows.cmake
+Z:/vc/share/cmake-4.3/Modules/Platform/WindowsPaths.cmake

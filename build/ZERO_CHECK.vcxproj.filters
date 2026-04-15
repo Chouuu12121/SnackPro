@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="Z:\gameprogramming\snake\build\CMakeFiles\c1877f8617f50ce29596c1a94435d16d\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A15DA908-55E1-3F5E-9BAD-8CC5FBBD9828}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

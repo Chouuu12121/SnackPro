@@ -1,0 +1,9 @@
+Z:\gameprogramming\snake\main.cpp;Z:\gameprogramming\snake\build\snake.dir\Debug\main.obj
+Z:\gameprogramming\snake\core\GameLoop.cpp;Z:\gameprogramming\snake\build\snake.dir\Debug\GameLoop.obj
+Z:\gameprogramming\snake\core\StateMachine.cpp;Z:\gameprogramming\snake\build\snake.dir\Debug\StateMachine.obj
+Z:\gameprogramming\snake\systems\InputSystem.cpp;Z:\gameprogramming\snake\build\snake.dir\Debug\InputSystem.obj
+Z:\gameprogramming\snake\systems\RenderSystem.cpp;Z:\gameprogramming\snake\build\snake.dir\Debug\RenderSystem.obj
+Z:\gameprogramming\snake\systems\TimeSystem.cpp;Z:\gameprogramming\snake\build\snake.dir\Debug\TimeSystem.obj
+Z:\gameprogramming\snake\gameplay\Snake.cpp;Z:\gameprogramming\snake\build\snake.dir\Debug\Snake.obj
+Z:\gameprogramming\snake\gameplay\Food.cpp;Z:\gameprogramming\snake\build\snake.dir\Debug\Food.obj
+Z:\gameprogramming\snake\persistence\SaveSystem.cpp;Z:\gameprogramming\snake\build\snake.dir\Debug\SaveSystem.obj

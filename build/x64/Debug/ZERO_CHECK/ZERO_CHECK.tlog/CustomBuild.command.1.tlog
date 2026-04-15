@@ -1,0 +1,10 @@
+^Z:\GAMEPROGRAMMING\SNAKE\BUILD\CMAKEFILES\C1877F8617F50CE29596C1A94435D16D\GENERATE.STAMP.RULE
+setlocal
+Z:\vc\bin\cmake.exe -SZ:/gameprogramming/snake -BZ:/gameprogramming/snake/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file Z:/gameprogramming/snake/build/SnakeConsole.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
